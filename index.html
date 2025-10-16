@@ -1,0 +1,1260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turn Your Local Business Into a Client Magnet</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background: white;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+        }
+        
+        .header {
+            text-align: center;
+            padding: 50px 20px;
+            background: linear-gradient(135deg, #ff6b6b, #ee5a24);
+            color: white;
+            margin: -20px -20px 40px -20px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+            animation: pulse 4s ease-in-out infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 0.5; }
+            50% { transform: scale(1.1); opacity: 0.8; }
+        }
+        
+        .header h1 {
+            font-size: 2.8em;
+            font-weight: bold;
+            margin-bottom: 15px;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.3);
+            position: relative;
+            z-index: 1;
+            line-height: 1.2;
+        }
+        
+        .subheader {
+            font-size: 1.4em;
+            margin-bottom: 25px;
+            color: #f8f9fa;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .hero-cta {
+            background: #fff;
+            color: #ff6b6b;
+            padding: 18px 45px;
+            font-size: 1.2em;
+            font-weight: bold;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            margin: 20px 0;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            position: relative;
+            z-index: 1;
+        }
+        
+        .hero-cta:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+        }
+        
+        .trust-badge {
+            background: rgba(255,255,255,0.2);
+            padding: 10px 20px;
+            border-radius: 30px;
+            display: inline-block;
+            margin-top: 15px;
+            font-size: 0.9em;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .hook {
+            font-size: 2em;
+            font-weight: bold;
+            text-align: center;
+            margin: 40px 0;
+            color: #2c3e50;
+            font-style: italic;
+            padding: 0 20px;
+        }
+        
+        .attention-grabber {
+            background: linear-gradient(135deg, #ffeaa7, #fdcb6e);
+            padding: 30px;
+            text-align: center;
+            margin: 30px 0;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .attention-grabber h2 {
+            color: #d63031;
+            font-size: 1.8em;
+            margin-bottom: 15px;
+        }
+        
+        .visual-icon {
+            font-size: 3em;
+            margin-bottom: 15px;
+            animation: bounce 2s infinite;
+        }
+        
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .problem {
+            background: linear-gradient(135deg, #fff3cd, #ffe8a1);
+            padding: 35px;
+            border-left: 6px solid #ffc107;
+            margin: 40px 0;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        
+        .problem h2 {
+            color: #856404;
+            margin-bottom: 20px;
+            font-size: 1.6em;
+        }
+        
+        .problem ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .problem li {
+            padding: 12px 0;
+            padding-left: 35px;
+            position: relative;
+            font-size: 1.1em;
+        }
+        
+        .problem li:before {
+            content: "❌";
+            position: absolute;
+            left: 0;
+            font-size: 1.3em;
+        }
+        
+        .empathy-box {
+            background: #f8d7da;
+            border: 3px dashed #dc3545;
+            padding: 25px;
+            margin: 25px 0;
+            border-radius: 10px;
+            font-size: 1.1em;
+            color: #721c24;
+            font-weight: 500;
+            text-align: center;
+        }
+        
+        .solution {
+            background: linear-gradient(135deg, #d4edda, #b8e6c0);
+            padding: 40px;
+            border-left: 6px solid #28a745;
+            margin: 40px 0;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        
+        .solution h2 {
+            color: #155724;
+            margin-bottom: 20px;
+            font-size: 1.7em;
+        }
+        
+        .benefits {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .benefits li {
+            padding: 15px 0;
+            padding-left: 45px;
+            position: relative;
+            font-weight: 500;
+            font-size: 1.05em;
+        }
+        
+        .benefits li:before {
+            content: "✅";
+            position: absolute;
+            left: 0;
+            font-size: 1.4em;
+        }
+        
+        .value-proposition {
+            background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+            padding: 35px;
+            margin: 40px 0;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .value-proposition h2 {
+            color: #0d47a1;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+        }
+        
+        .price-comparison {
+            display: flex;
+            justify-content: space-around;
+            margin: 30px 0;
+            gap: 20px;
+        }
+        
+        .price-box {
+            flex: 1;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        
+        .price-box.bad {
+            background: #ffebee;
+            border: 2px solid #f44336;
+        }
+        
+        .price-box.good {
+            background: #e8f5e9;
+            border: 3px solid #4caf50;
+            transform: scale(1.05);
+        }
+        
+        .price-value {
+            font-size: 2.5em;
+            font-weight: bold;
+            margin: 15px 0;
+        }
+        
+        .social-proof {
+            background: linear-gradient(135deg, #e3f2fd, #c5e1f5);
+            padding: 40px;
+            border-left: 6px solid #2196f3;
+            margin: 40px 0;
+            text-align: center;
+            border-radius: 10px;
+        }
+        
+        .testimonial {
+            background: white;
+            padding: 25px;
+            margin: 25px 0;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            font-style: italic;
+            font-size: 1.1em;
+            color: #1565c0;
+            position: relative;
+        }
+        
+        .testimonial:before {
+            content: '"';
+            font-size: 4em;
+            position: absolute;
+            top: -10px;
+            left: 10px;
+            color: #2196f3;
+            opacity: 0.3;
+        }
+        
+        .stars {
+            color: #ffc107;
+            font-size: 1.3em;
+            margin-bottom: 10px;
+        }
+        
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            margin: 40px 0;
+            text-align: center;
+            gap: 20px;
+        }
+        
+        .stat {
+            flex: 1;
+            padding: 30px 20px;
+            background: linear-gradient(135deg, #ff6b6b, #ee5a24);
+            color: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease;
+        }
+        
+        .stat:hover {
+            transform: translateY(-5px);
+        }
+        
+        .stat-number {
+            font-size: 3em;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .stat-label {
+            font-size: 1em;
+            margin-top: 10px;
+            font-weight: 500;
+        }
+        
+        .cta-section {
+            background: linear-gradient(135deg, #ff6b6b, #ee5a24);
+            color: white;
+            padding: 45px 30px;
+            text-align: center;
+            margin: 50px -20px 50px -20px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .cta-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="2" fill="white" opacity="0.1"/></svg>');
+            opacity: 0.5;
+        }
+        
+        .cta-section h2 {
+            position: relative;
+            z-index: 1;
+            font-size: 2.2em;
+            margin-bottom: 15px;
+        }
+        
+        .cta-button {
+            background: #fff;
+            color: #ff6b6b;
+            padding: 22px 50px;
+            font-size: 1.4em;
+            font-weight: bold;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            margin: 25px 0;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            position: relative;
+            z-index: 1;
+            animation: pulse-button 2s infinite;
+        }
+        
+        @keyframes pulse-button {
+            0%, 100% { box-shadow: 0 10px 30px rgba(0,0,0,0.3); }
+            50% { box-shadow: 0 15px 40px rgba(0,0,0,0.4), 0 0 0 10px rgba(255,255,255,0.2); }
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+        }
+        
+        .urgency {
+            background: #dc3545;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            margin: 30px 0;
+            border-radius: 10px;
+            font-weight: bold;
+            font-size: 1.1em;
+            box-shadow: 0 5px 20px rgba(220, 53, 69, 0.4);
+            animation: urgent-pulse 1.5s infinite;
+        }
+        
+        @keyframes urgent-pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.02); }
+        }
+        
+        .countdown {
+            background: #212529;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            margin: 30px 0;
+            border-radius: 10px;
+            font-size: 1.2em;
+        }
+        
+        .timer {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 15px;
+        }
+        
+        .timer-box {
+            background: #ff6b6b;
+            padding: 15px 25px;
+            border-radius: 10px;
+        }
+        
+        .timer-number {
+            font-size: 2em;
+            font-weight: bold;
+        }
+        
+        .timer-label {
+            font-size: 0.8em;
+            margin-top: 5px;
+        }
+        
+        .guarantee {
+            background: linear-gradient(135deg, #fff9e6, #ffe9a0);
+            padding: 35px;
+            border: 4px solid #28a745;
+            margin: 40px 0;
+            text-align: center;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .guarantee-badge {
+            font-size: 4em;
+            margin-bottom: 15px;
+            animation: rotate 3s linear infinite;
+        }
+        
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        
+        .process {
+            margin: 50px 0;
+        }
+        
+        .process h2 {
+            text-align: center;
+            font-size: 2em;
+            color: #2c3e50;
+            margin-bottom: 30px;
+        }
+        
+        .process-step {
+            display: flex;
+            align-items: center;
+            margin: 25px 0;
+            padding: 25px;
+            background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .process-step:hover {
+            transform: translateX(10px);
+        }
+        
+        .step-number {
+            background: linear-gradient(135deg, #ff6b6b, #ee5a24);
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.5em;
+            margin-right: 25px;
+            box-shadow: 0 5px 15px rgba(255, 107, 107, 0.4);
+        }
+        
+        .process-content h3 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 1.3em;
+        }
+        
+        .objection-handler {
+            background: linear-gradient(135deg, #fff3cd, #ffe8a1);
+            padding: 25px;
+            border-radius: 15px;
+            margin: 25px 0;
+            border-left: 5px solid #ffc107;
+        }
+        
+        .objection-handler h3 {
+            color: #856404;
+            margin-bottom: 12px;
+            font-size: 1.3em;
+        }
+        
+        .objection-handler p {
+            font-size: 1.05em;
+            line-height: 1.7;
+        }
+        
+        .bonus-section {
+            background: linear-gradient(135deg, #e1f5fe, #b3e5fc);
+            padding: 40px;
+            margin: 40px 0;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .bonus-section h2 {
+            text-align: center;
+            color: #01579b;
+            font-size: 2em;
+            margin-bottom: 30px;
+        }
+        
+        .bonus-item {
+            background: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            display: flex;
+            align-items: center;
+        }
+        
+        .bonus-icon {
+            font-size: 2.5em;
+            margin-right: 20px;
+        }
+        
+        .bonus-value {
+            color: #dc3545;
+            font-weight: bold;
+            font-size: 1.2em;
+            margin-top: 5px;
+        }
+        
+        .scarcity-banner {
+            background: linear-gradient(135deg, #d32f2f, #c62828);
+            color: white;
+            padding: 15px;
+            text-align: center;
+            margin: 30px -20px;
+            font-weight: bold;
+            font-size: 1.1em;
+            box-shadow: 0 5px 20px rgba(211, 47, 47, 0.4);
+        }
+        
+        .faq-section {
+            margin: 50px 0;
+        }
+        
+        .faq-section h2 {
+            text-align: center;
+            font-size: 2em;
+            color: #2c3e50;
+            margin-bottom: 30px;
+        }
+        
+        .faq-item {
+            background: #f8f9fa;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+        }
+        
+        .faq-question {
+            color: #2c3e50;
+            font-weight: bold;
+            font-size: 1.2em;
+            margin-bottom: 10px;
+        }
+        
+        .faq-answer {
+            color: #555;
+            line-height: 1.7;
+        }
+        
+        .risk-reversal {
+            background: linear-gradient(135deg, #c8e6c9, #a5d6a7);
+            padding: 35px;
+            margin: 40px 0;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .comparison-table {
+            margin: 40px 0;
+            overflow-x: auto;
+        }
+        
+        .comparison-table table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        
+        .comparison-table th {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 20px;
+            text-align: left;
+            font-size: 1.1em;
+        }
+        
+        .comparison-table td {
+            padding: 20px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        
+        .comparison-table tr:hover {
+            background: #f5f5f5;
+        }
+        
+        .checkmark {
+            color: #28a745;
+            font-size: 1.5em;
+        }
+        
+        .crossmark {
+            color: #dc3545;
+            font-size: 1.5em;
+        }
+        
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2em;
+            }
+            
+            .hook {
+                font-size: 1.5em;
+            }
+            
+            .stats {
+                flex-direction: column;
+            }
+            
+            .process-step {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .step-number {
+                margin-right: 0;
+                margin-bottom: 15px;
+            }
+            
+            .price-comparison {
+                flex-direction: column;
+            }
+            
+            .timer {
+                flex-wrap: wrap;
+            }
+            
+            .bonus-item {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .bonus-icon {
+                margin-right: 0;
+                margin-bottom: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>STOP Watching Your Competitors Steal Your Customers</h1>
+            <p class="subheader">The Local Business Growth System That Guarantees Results in 90 Days or You Don't Pay</p>
+            <a href="#" class="hero-cta" onclick="bookCall()">
+                📞 BOOK YOUR FREE STRATEGY CALL NOW
+            </a>
+            <div class="trust-badge">
+                ⭐ Trusted by 200+ Local Businesses • 4.9/5 Rating
+            </div>
+        </div>
+
+        <div class="attention-grabber">
+            <div class="visual-icon">⚠️</div>
+            <h2>Your Competitors Are Winning. Here's Why...</h2>
+            <p style="font-size: 1.2em; margin-top: 15px;">While you're working IN your business, they're dominating YOUR local market. Every day you wait is money in THEIR pocket.</p>
+        </div>
+
+        <div class="hook">
+            "The Average Local Business Loses $127,000 in Revenue Every Year Due to Poor Marketing. Are You One of Them?"
+        </div>
+
+        <div class="problem">
+            <h2>🚨 Does This Sound Familiar?</h2>
+            <p style="margin-bottom: 20px;">If you're nodding your head to any of these, you're leaving serious money on the table:</p>
+            <ul>
+                <li><strong>Your phone isn't ringing</strong> like it used to, and you're constantly worried about next month's revenue</li>
+                <li><strong>You're invisible online</strong> while competitors with inferior products rank #1 on Google</li>
+                <li><strong>Your Facebook ads are a black hole</strong> - money goes in, nothing comes out</li>
+                <li><strong>Customers ghost you</strong> after asking for quotes because you're "too expensive" (spoiler: you're not positioning value correctly)</li>
+                <li><strong>You rely on word-of-mouth</strong> but your best customers aren't referring anyone</li>
+                <li><strong>Your website looks like it's from 2005</strong> and you're embarrassed to send people there</li>
+                <li><strong>You've tried marketing agencies before</strong> and they over-promised and under-delivered</li>
+                <li><strong>You're working 60+ hours a week</strong> just to stay afloat while competitors seem to be thriving</li>
+            </ul>
+        </div>
+
+        <div class="empathy-box">
+            💔 "I know exactly how you feel. I've worked with hundreds of local business owners who were at their breaking point, watching their dreams slowly slip away while competitors thrived. But here's the truth: It's NOT your fault."
+        </div>
+
+        <div class="scarcity-banner">
+            🔥 ATTENTION: Only 2 Spots Remaining for This Month • Next Opening: December 2025
+        </div>
+
+        <div class="value-proposition">
+            <h2>The Real Cost of Doing Nothing</h2>
+            <div class="price-comparison">
+                <div class="price-box bad">
+                    <h3>DIY Marketing</h3>
+                    <div class="price-value">$0?</div>
+                    <p><strong>Hidden Costs:</strong></p>
+                    <ul style="text-align: left; margin-top: 15px;">
+                        <li>• 15-20 hours/week of your time</li>
+                        <li>• Your time = $5,000-$10,000/month</li>
+                        <li>• Lost revenue from neglecting core business</li>
+                        <li>• Trial and error = wasted ad spend</li>
+                        <li>• Steep learning curve</li>
+                    </ul>
+                    <p style="margin-top: 15px; color: #c62828; font-weight: bold;">Real Cost: $15,000+/month</p>
+                </div>
+                <div class="price-box good">
+                    <h3>Our Done-For-You System</h3>
+                    <div class="price-value" style="color: #2e7d32;">$2,997</div>
+                    <p><strong>You Get:</strong></p>
+                    <ul style="text-align: left; margin-top: 15px;">
+                        <li>✅ Complete marketing system</li>
+                        <li>✅ Expert team handling everything</li>
+                        <li>✅ Proven strategies that work</li>
+                        <li>✅ Your time back to run business</li>
+                        <li>✅ Guaranteed results or refund</li>
+                    </ul>
+                    <p style="margin-top: 15px; color: #2e7d32; font-weight: bold;">ROI: 300-500% in 90 days</p>
+                </div>
+            </div>
+            <p style="margin-top: 25px; font-size: 1.2em; color: #0d47a1;"><strong>One New Client Pays for the Entire Program. Everything After is Pure Profit.</strong></p>
+        </div>
+
+        <div class="cta-section">
+            <h2>Ready to Stop the Bleeding?</h2>
+            <p style="font-size: 1.2em; position: relative; z-index: 1;">Book your FREE 30-minute strategy call and discover the exact roadmap to dominate your local market</p>
+            <a href="#" class="cta-button" onclick="bookCall()">
+                CLAIM YOUR FREE STRATEGY SESSION
+            </a>
+            <p style="position: relative; z-index: 1; margin-top: 15px;">
+                ✓ No credit card required • ✓ No pushy sales tactics • ✓ Just actionable strategies
+            </p>
+        </div>
+
+        <div class="solution">
+            <h2>Introducing: The Local Dominance System</h2>
+            <p style="font-size: 1.15em; margin-bottom: 25px;">This isn't another "marketing strategy." This is a complete, done-for-you system that turns your local business into the go-to authority in your market. We've used this exact system to help over 200 local businesses go from struggling to thriving.</p>
+            
+            <h3 style="color: #155724; font-size: 1.4em; margin: 25px 0 15px 0;">Here's Exactly What You Get:</h3>
+            <ul class="benefits">
+                <li><strong>Google My Business Domination:</strong> We optimize every aspect of your Google presence so you show up first when customers search for your services. No more being invisible while competitors steal your customers.</li>
+                <li><strong>Automated Client Attraction Funnel:</strong> Your website becomes a 24/7 sales machine that converts visitors into paying customers while you sleep. We build the entire system from scratch.</li>
+                <li><strong>Social Media Authority Positioning:</strong> We create and post content that positions you as THE expert in your field. No more being just another option - you become the obvious choice.</li>
+                <li><strong>5-Star Review Generation System:</strong> Get a steady stream of glowing reviews automatically. We make it effortless for happy customers to spread the word about your business.</li>
+                <li><strong>Automated Referral Machine:</strong> Turn every customer into a walking billboard for your business. Our system generates referrals on autopilot.</li>
+                <li><strong>Competitor Spy System:</strong> Know exactly what your competitors are doing and stay three steps ahead. We monitor their every move so you can counter their strategies.</li>
+                <li><strong>Retargeting Campaigns:</strong> Follow potential customers around the internet until they become actual customers. Most businesses lose 97% of visitors - we capture them.</li>
+                <li><strong>Email Marketing That Converts:</strong> We build and manage email campaigns that keep customers coming back and spending more.</li>
+                <li><strong>Monthly ROI Tracking Dashboard:</strong> See exactly how much money you're making from every dollar spent. Complete transparency, always.</li>
+                <li><strong>Dedicated Success Manager:</strong> You get a real person (not a chatbot) who knows your business inside and out and is obsessed with your success.</li>
+            </ul>
+        </div>
+
+        <div class="bonus-section">
+            <h2>🎁 BONUS: Act Now and Get These FREE</h2>
+            <div class="bonus-item">
+                <div class="bonus-icon">📱</div>
+                <div>
+                    <h3>Mobile-Optimized Website Audit</h3>
+                    <p>We'll analyze your website and show you exactly why you're losing mobile customers (73% of traffic is mobile!)</p>
+                    <div class="bonus-value">VALUE: $997</div>
+                </div>
+            </div>
+            <div class="bonus-item">
+                <div class="bonus-icon">🎯</div>
+                <div>
+                    <h3>Custom Local Market Analysis</h3>
+                    <p>Get a detailed report on your competition, market opportunities, and untapped customer segments in your area</p>
+                    <div class="bonus-value">VALUE: $1,497</div>
+                </div>
+            </div>
+            <div class="bonus-item">
+                <div class="bonus-icon">📊</div>
+                <div>
+                    <h3>First Month Ad Spend Management FREE</h3>
+                    <p>We'll manage your ad campaigns at no charge for the first 30 days. See results before paying for management.</p>
+                    <div class="bonus-value">VALUE: $1,200</div>
+                </div>
+            </div>
+            <div class="bonus-item">
+                <div class="bonus-icon">🚀</div>
+                <div>
+                    <h3>Fast-Track Implementation</h3>
+                    <p>Jump the queue and get your system up and running in 7 days instead of 21 days</p>
+                    <div class="bonus-value">VALUE: $797</div>
+                </div>
+            </div>
+            <p style="text-align: center; margin-top: 30px; font-size: 1.3em; color: #01579b;"><strong>Total Bonus Value: $4,491</strong> - Yours FREE When You Book Today</p>
+        </div>
+
+        <div class="countdown">
+            <p>⏰ <strong>SPECIAL OFFER EXPIRES IN:</strong></p>
+            <div class="timer">
+                <div class="timer-box">
+                    <div class="timer-number" id="hours">23</div>
+                    <div class="timer-label">HOURS</div>
+                </div>
+                <div class="timer-box">
+                    <div class="timer-number" id="minutes">47</div>
+                    <div class="timer-label">MINUTES</div>
+                </div>
+                <div class="timer-box">
+                    <div class="timer-number" id="seconds">32</div>
+                    <div class="timer-label">SECONDS</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="social-proof">
+            <h2>⭐ What Our Clients Are Saying</h2>
+            <p style="font-size: 1.2em; margin-bottom: 30px; color: #0d47a1;">Real businesses. Real results. Real testimonials.</p>
+            
+            <div class="testimonial">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                "I was skeptical because I'd been burned by three other agencies. But these guys are different. In 90 days, we went from 3-4 new patients per month to 47. Our revenue tripled. The phone literally doesn't stop ringing. My only regret is not finding them sooner."
+                <br><br><strong>- Dr. Sarah Mitchell, Dental Practice Owner, Austin TX</strong>
+                <br><em>Revenue Increase: 312% in 4 months</em>
+            </div>
+            
+            <div class="testimonial">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                "After COVID, my restaurant was on life support. I was two months away from closing. They built us a complete online ordering system, got us ranking #1 on Google, and our reservations exploded. We're now fully booked every weekend and just signed a lease for a second location. They literally saved my business and my family's livelihood."
+                <br><br><strong>- Mike Rodriguez, Restaurant Owner, Denver CO</strong>
+                <br><em>Revenue Increase: 340% in 6 months</em>
+            </div>
+            
+            <div class="testimonial">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                "I thought I knew marketing because I took an online course. I was so wrong. These experts showed me how much money I was leaving on the table. Within 60 days, my gym went from 47 members to 186 members. My income went from barely covering rent to six figures. Best investment I've ever made."
+                <br><br><strong>- Jennifer Lopez, Fitness Studio Owner, Miami FL</strong>
+                <br><em>Member Growth: 295% in 2 months</em>
+            </div>
+            
+            <div class="testimonial">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                "As a contractor, I always relied on word-of-mouth and it dried up fast. Now I have more leads than I can handle. I had to hire 3 new crews just to keep up. The ROI is insane - I'm making $15 for every $1 I spend. I'm actually turning down projects now because we're so booked out."
+                <br><br><strong>- Tom Williams, Home Remodeling Contractor, Seattle WA</strong>
+                <br><em>Lead Volume: 12x increase in 3 months</em>
+            </div>
+            
+            <div class="testimonial">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                "I spent $30,000 with another agency and got zero results. I was ready to give up on marketing completely. Then I found these guys. Not only did they get me results in the first month, but they also showed me exactly where the other agency was failing. They're transparent, honest, and actually care about results. Profit is up 280% and climbing."
+                <br><br><strong>- David Chen, Law Firm Owner, Chicago IL</strong>
+                <br><em>Client Acquisition Cost: Down 67%</em>
+            </div>
+        </div>
+
+        <div class="stats">
+            <div class="stat">
+                <div class="stat-number">247+</div>
+                <div class="stat-label">Local Businesses Transformed</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number">90</div>
+                <div class="stat-label">Days to Guaranteed Results</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number">340%</div>
+                <div class="stat-label">Average Revenue Increase</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number">4.9</div>
+                <div class="stat-label">Average Client Rating</div>
+            </div>
+        </div>
+
+        <div class="comparison-table">
+            <h2 style="text-align: center; font-size: 2em; margin-bottom: 30px; color: #2c3e50;">Us vs. Other Agencies vs. DIY</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Feature</th>
+                        <th style="background: linear-gradient(135deg, #28a745, #20c997);">Our System</th>
+                        <th>Typical Agency</th>
+                        <th>DIY</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Results Guarantee</strong></td>
+                        <td><span class="checkmark">✓</span> Money-back if no results</td>
+                        <td><span class="crossmark">✗</span> No guarantees</td>
+                        <td><span class="crossmark">✗</span> Trial & error</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Local Market Expertise</strong></td>
+                        <td><span class="checkmark">✓</span> 7+ years local focus</td>
+                        <td><span class="crossmark">✗</span> Generic strategies</td>
+                        <td><span class="crossmark">✗</span> Learning as you go</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Dedicated Success Manager</strong></td>
+                        <td><span class="checkmark">✓</span> Personal expert</td>
+                        <td><span class="crossmark">✗</span> Shared account rep</td>
+                        <td><span class="crossmark">✗</span> You're on your own</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Time to See Results</strong></td>
+                        <td><span class="checkmark">✓</span> 30-45 days</td>
+                        <td><span class="crossmark">✗</span> 6-12 months (maybe)</td>
+                        <td><span class="crossmark">✗</span> 12+ months</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Transparent Pricing</strong></td>
+                        <td><span class="checkmark">✓</span> Fixed monthly rate</td>
+                        <td><span class="crossmark">✗</span> Hidden fees</td>
+                        <td><span class="crossmark">✗</span> Unknown costs</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Cancel Anytime</strong></td>
+                        <td><span class="checkmark">✓</span> No contracts</td>
+                        <td><span class="crossmark">✗</span> 6-12 month lock-in</td>
+                        <td><span class="checkmark">✓</span> N/A</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Weekly Progress Reports</strong></td>
+                        <td><span class="checkmark">✓</span> Detailed analytics</td>
+                        <td><span class="crossmark">✗</span> Monthly (if lucky)</td>
+                        <td><span class="crossmark">✗</span> Manual tracking</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Your Time Investment</strong></td>
+                        <td><span class="checkmark">✓</span> 2 hours/month</td>
+                        <td><span class="crossmark">✗</span> 5-10 hours/month</td>
+                        <td><span class="crossmark">✗</span> 20+ hours/week</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="process">
+            <h2>Our Proven 4-Step Local Dominance Process</h2>
+            <p style="text-align: center; font-size: 1.15em; color: #555; margin-bottom: 35px;">This is the exact system we use for every client. No guesswork. No experiments. Just proven strategies that work.</p>
+            
+            <div class="process-step">
+                <div class="step-number">1</div>
+                <div class="process-content">
+                    <h3>🔍 Deep Dive Discovery & Audit</h3>
+                    <p>We analyze everything: your current marketing, your competitors, your target market, your unique advantages, and your untapped opportunities. We identify the low-hanging fruit that will generate quick wins while building your long-term dominance strategy.</p>
+                    <p style="margin-top: 10px; color: #28a745; font-weight: bold;">Timeline: Week 1</p>
+                </div>
+            </div>
+            
+            <div class="process-step">
+                <div class="step-number">2</div>
+                <div class="process-content">
+                    <h3>🚀 Rapid Implementation & Optimization</h3>
+                    <p>We build your complete marketing infrastructure: optimized Google My Business, conversion-focused website updates, automated review system, social media content calendar, and targeted ad campaigns. Everything is set up, tested, and ready to generate leads.</p>
+                    <p style="margin-top: 10px; color: #28a745; font-weight: bold;">Timeline: Weeks 2-3</p>
+                </div>
+            </div>
+            
+            <div class="process-step">
+                <div class="step-number">3</div>
+                <div class="process-content">
+                    <h3>📈 Launch, Monitor & Scale</h3>
+                    <p>We launch all systems simultaneously and monitor performance in real-time. We make daily micro-adjustments to maximize ROI. You start seeing results immediately - more calls, more appointments, more customers. We scale what works and eliminate what doesn't.</p>
+                    <p style="margin-top: 10px; color: #28a745; font-weight: bold;">Timeline: Weeks 4-8</p>
+                </div>
+            </div>
+            
+            <div class="process-step">
+                <div class="step-number">4</div>
+                <div class="process-content">
+                    <h3>👑 Market Domination & Expansion</h3>
+                    <p>Once we've established your dominance, we expand your reach, increase your market share, and position you as THE authority in your space. Your competitors will be wondering what happened while you're counting the profits.</p>
+                    <p style="margin-top: 10px; color: #28a745; font-weight: bold;">Timeline: Ongoing</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="cta-section">
+            <h2>Stop Losing Money to Your Competitors</h2>
+            <p style="font-size: 1.2em; position: relative; z-index: 1;">Every day you wait, your competitors are capturing customers that should be yours</p>
+            <a href="#" class="cta-button" onclick="bookCall()">
+                YES! I WANT TO DOMINATE MY LOCAL MARKET
+            </a>
+            <p style="position: relative; z-index: 1; margin-top: 15px; font-size: 1.1em;">
+                🎯 Limited to 5 new clients per month<br>
+                ⚡ Get started in 7 days or less<br>
+                💎 $4,491 in bonuses included FREE
+            </p>
+        </div>
+
+        <div class="faq-section">
+            <h2>❓ Frequently Asked Questions</h2>
+            
+            <div class="faq-item">
+                <div class="faq-question">How is this different from every other marketing agency?</div>
+                <div class="faq-answer">We specialize ONLY in local businesses. We don't work with e-commerce, SaaS, or national brands. We've spent 7+ years perfecting local marketing. Plus, we're the only agency that guarantees results or you don't pay. If we don't deliver measurable results in 90 days, we work for free until we do. Can your current agency say that?</div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">How quickly will I see results?</div>
+                <div class="faq-answer">Most clients see their first new leads within 14-21 days. Significant revenue increases typically happen within 45-60 days. By day 90, you should see a minimum 200% ROI or we keep working for free. The beauty of local marketing is that results come much faster than national campaigns because the audience is smaller and more targeted.</div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">What if I've tried marketing before and it didn't work?</div>
+                <div class="faq-answer">You're not alone - 73% of our clients have been burned by other agencies. The problem wasn't marketing; it was the WRONG marketing. Most agencies use cookie-cutter strategies that don't work for local businesses. We use hyper-targeted, location-specific strategies that actually convert. Plus, our guarantee means you have zero risk.</div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">How much time do I need to invest?</div>
+                <div class="faq-answer">Approximately 2 hours per month. We handle 95% of everything. Your only job is to attend weekly 15-minute check-in calls and approve content before it goes live. That's it. We want you focused on running your business and serving customers, not learning marketing.</div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">Do I need to sign a long-term contract?</div>
+                <div class="faq-answer">Absolutely not. We operate month-to-month. You can cancel anytime with 30 days notice. We don't believe in trapping clients in contracts. If we're not delivering results, you shouldn't be forced to stay. Our goal is to make you so much money that you'd be crazy to leave.</div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">What if my market is already saturated?</div>
+                <div class="faq-answer">Perfect! That means there's money to be made. A "saturated" market just means there's high demand. The question is: who's capturing that demand? Right now, it's probably your competitors. With the right strategy, you can flip the script and become the dominant player. We've done it hundreds of times.</div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">What industries do you work with?</div>
+                <div class="faq-answer">We specialize in service-based local businesses: dentists, doctors, lawyers, contractors, home services, fitness studios, restaurants, salons, spas, chiropractors, auto repair, and more. If you serve customers in a specific geographic area and have high customer lifetime value, we can help you dominate.</div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">What's included in the $2,997/month investment?</div>
+                <div class="faq-answer">EVERYTHING. Google My Business optimization, website conversion optimization, SEO, social media management, review generation, ad campaign management, email marketing, retargeting campaigns, monthly strategy sessions, weekly reports, dedicated success manager, and unlimited support. There are ZERO hidden fees or upsells. Oh, and if you book today, you get $4,491 in bonuses absolutely free.</div>
+            </div>
+        </div>
+
+        <div class="objection-handler">
+            <h3>💭 "This sounds expensive..."</h3>
+            <p>Let's do the math. The average local business customer is worth $2,000-$10,000 over their lifetime. We typically generate 10-30 new customers in the first 90 days. That's $20,000-$300,000 in new revenue. Our program costs $8,991 for 90 days. Even at the low end, you're looking at a 122% ROI. Most clients see 300-500% ROI. The question isn't "can I afford this?" - it's "can I afford NOT to do this?"</p>
+        </div>
+
+        <div class="objection-handler">
+            <h3>💭 "I've been burned by marketing agencies before..."</h3>
+            <p>We hear this constantly. And honestly? We don't blame you. The marketing industry is full of smooth-talking salespeople who over-promise and under-deliver. That's exactly why we're different. We put our money where our mouth is with an iron-clad guarantee. If we don't deliver results in 90 days, we work for FREE. No other agency does this because they can't - their strategies don't work. Ours do, which is why we can make this guarantee confidently.</p>
+        </div>
+
+        <div class="objection-handler">
+            <h3>💭 "I don't have time for this right now..."</h3>
+            <p>That's EXACTLY why you need us. You're stuck in the business, not working ON the business. The irony? Doing nothing costs you MORE time because you're constantly scrambling for customers. Our system runs on autopilot. You invest 2 hours per month and get your life back. More importantly, you get MORE customers with LESS effort. The real question is: do you have time to keep struggling?</p>
+        </div>
+
+        <div class="objection-handler">
+            <h3>💭 "I need to think about it..."</h3>
+            <p>Totally understand. But here's what "thinking about it" actually costs you: Let's say you wait 30 days to decide. That's 30 days your competitors are capturing YOUR customers. Based on our average client results, that's 10-15 customers you just lost = $20,000-$150,000 in revenue that went to your competition. Not to mention, we only accept 5 new clients per month. If you wait, your spot may be gone. Is "thinking about it" really worth $100,000+?</p>
+        </div>
+
+        <div class="guarantee">
+            <div class="guarantee-badge">🛡️</div>
+            <h2>Our Triple Guarantee</h2>
+            <div style="text-align: left; max-width: 600px; margin: 25px auto;">
+                <p style="margin: 15px 0;"><strong>✓ Results Guarantee:</strong> If you don't see measurable results in 90 days (more leads, more customers, more revenue), we work for FREE until you do.</p>
+                <p style="margin: 15px 0;"><strong>✓ Response Guarantee:</strong> We respond to all messages within 4 business hours. Your success is our obsession.</p>
+                <p style="margin: 15px 0;"><strong>✓ Transparency Guarantee:</strong> You get full access to all accounts, data, and strategies. No black boxes. No secrets. Complete transparency.</p>
+            </div>
+            <p style="margin-top: 25px; font-size: 1.2em; color: #2c3e50;"><strong>Translation: You literally cannot lose.</strong> Either you win big, or you pay nothing.</p>
+        </div>
+
+        <div class="risk-reversal">
+            <h2>🎯 Zero-Risk Trial</h2>
+            <p style="font-size: 1.2em; margin: 20px 0;">Here's how confident we are: Start today and if you're not seeing real, measurable progress in 30 days, we'll refund your first month AND give you all the work we've done for FREE. You keep everything - the website improvements, the Google optimization, the content, everything.</p>
+            <p style="font-size: 1.15em; color: #2c3e50; font-weight: bold;">You literally risk nothing while standing to gain everything.</p>
+        </div>
+
+        <div class="urgency">
+            🚨 FINAL WARNING: We're Capping New Clients at 5 Per Month • 2 Spots Remaining • Next Availability: Not Until December 2025
+        </div>
+
+        <div class="cta-section">
+            <h2 style="font-size: 2.5em;">The Choice Is Yours...</h2>
+            <p style="font-size: 1.3em; margin: 25px 0; position: relative; z-index: 1;">
+                <strong>Path #1:</strong> Keep doing what you're doing. Watch competitors steal your customers. Struggle with inconsistent revenue. Work 60+ hour weeks. Wonder if you'll still be in business next year.<br><br>
+                <strong>Path #2:</strong> Take action TODAY. Let us build you a customer-generating machine. Watch your business transform in 90 days. Finally have the thriving business you deserve. Sleep well at night knowing customers are coming automatically.
+            </p>
+            <a href="#" class="cta-button" onclick="bookCall()">
+                I CHOOSE PATH #2 → BOOK MY CALL NOW
+            </a>
+            <p style="position: relative; z-index: 1; margin-top: 20px; font-size: 1.1em;">
+                📞 30-minute strategy call<br>
+                💰 Completely free • No strings attached<br>
+                🎁 Walk away with actionable strategies even if we don't work together<br>
+                ⚡ Available appointments filling fast
+            </p>
+            
+            <div style="background: rgba(255,255,255,0.15); padding: 20px; border-radius: 15px; margin-top: 30px; position: relative; z-index: 1;">
+                <p style="font-size: 1.15em; margin-bottom: 15px;"><strong>What Happens on the Call:</strong></p>
+                <p style="text-align: left; max-width: 500px; margin: 0 auto;">
+                    ✓ We audit your current marketing (find hidden opportunities)<br>
+                    ✓ We analyze your competition (show you what they're doing wrong)<br>
+                    ✓ We create a custom 90-day action plan (specific to YOUR business)<br>
+                    ✓ We show you exactly how much money you're leaving on the table<br>
+                    ✓ You decide if we're a good fit (ZERO pressure)</p>
+            </div>
+        </div>
+
+        <div style="background: #f8f9fa; padding: 40px 20px; margin: 40px -20px -20px -20px; text-align: center;">
+            <h2 style="color: #2c3e50; margin-bottom: 20px;">One Last Thing...</h2>
+            <p style="font-size: 1.15em; color: #555; max-width: 700px; margin: 0 auto 25px auto; line-height: 1.8;">
+                I've been in your shoes. I know what it's like to pour your heart, soul, and savings into a business only to watch it struggle while competitors thrive. I know the sleepless nights. The stress. The fear of failure.<br><br>
+                But I also know what's possible when you have the RIGHT marketing system in place. I've seen hundreds of business owners go from barely surviving to absolutely thriving.<br><br>
+                The difference between struggling and success isn't talent, luck, or even the quality of your product. It's having a proven system that attracts customers on autopilot.<br><br>
+                That's what we give you. And we guarantee it works.<br><br>
+                So the only question left is: Are you ready to stop struggling and start thriving?
+            </p>
+            <a href="#" class="hero-cta" onclick="bookCall()" style="margin-top: 25px;">
+                YES! BOOK MY FREE STRATEGY CALL
+            </a>
+            <p style="margin-top: 20px; color: #777;">
+                P.S. - Remember, we only accept 5 new clients per month and 2 spots are already taken. Once they're gone, you'll be waiting until December. Don't let your competitors get another day's head start.</p>
+            <p style="margin-top: 15px; font-weight: bold; color: #dc3545;">
+                P.P.S. - Every day you wait costs you money. Your competitors aren't waiting. Neither should you.
+            </p>
+        </div>
+    </div>
+
+    <script>
+        function bookCall() {
+            // Replace with your actual booking URL
+            const bookingURL = 'https://calendly.com/mymarketingx/30m-strategy-call?month=2025-10
+';
+            window.open(bookingURL, '_blank');
+            
+            // Optional: Track the conversion
+            if (typeof gtag !== 'undefined') {
+                gtag('event', 'conversion', {
+                    'send_to': 'AW-CONVERSION_ID/CONVERSION_LABEL',
+                    'value': 1.0,
+                    'currency': 'USD'
+                });
+            }
+            
+            // Optional: Track which CTA was clicked
+            console.log('CTA clicked');
+        }
+        
+        // Countdown timer
+        function updateCountdown() {
+            const now = new Date();
+            const midnight = new Date();
+            midnight.setHours(24, 0, 0, 0);
+            
+            const diff = midnight - now;
+            
+            const hours = Math.floor(diff / (1000 * 60 * 60));
+            const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+            
+            document.getElementById('hours').textContent = hours.toString().padStart(2, '0');
+            document.getElementById('minutes').textContent = minutes.toString().padStart(2, '0');
+            document.getElementById('seconds').textContent = seconds.toString().padStart(2, '0');
+        }
+        
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+        
+        // Add scroll tracking for optimization
+        let maxScroll = 0;
+        const scrollMilestones = [25, 50, 75, 100];
+        
+        window.addEventListener('scroll', function() {
+            const scrollPercent = Math.round((window.scrollY / (document.body.scrollHeight - window.innerHeight)) * 100);
+            
+            if (scrollPercent > maxScroll) {
+                maxScroll = scrollPercent;
+                
+                // Track scroll milestones
+                scrollMilestones.forEach(milestone => {
+                    if (scrollPercent >= milestone && maxScroll < milestone + 1) {
+                        if (typeof gtag !== 'undefined') {
+                            gtag('event', 'scroll_depth', {
+                                'event_category': 'engagement',
+                                'event_label': milestone + '%'
+                            });
+                        }
+                        console.log('Scroll milestone:', milestone + '%');
+                    }
+                });
+            }
+        });
+        
+        // Track time on page
+        let timeOnPage = 0;
+        setInterval(() => {
+            timeOnPage += 10;
+            if (timeOnPage % 60 === 0 && typeof gtag !== 'undefined') {
+                gtag('event', 'time_on_page', {
+                    'event_category': 'engagement',
+                    'event_label': (timeOnPage / 60) + ' minutes'
+                });
+            }
+        }, 10000);
+    </script>
+</body>
+</html>
+
